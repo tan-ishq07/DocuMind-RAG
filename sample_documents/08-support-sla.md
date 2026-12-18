@@ -1,0 +1,2 @@
+# Northstar Systems — Customer Support SLA
+Priority-one support tickets receive an initial response within 1 hour. Priority-two tickets receive a response within 4 business hours. Standard requests receive a response within 2 business days. Support coverage is 09:00 to 18:00 IST on business days, with a separate emergency escalation channel for critical incidents. Customer satisfaction is collected after each closed ticket. The service desk records escalation history and resolution notes.

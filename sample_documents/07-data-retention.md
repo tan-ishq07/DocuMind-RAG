@@ -1,0 +1,2 @@
+# Northstar Systems — Data Retention
+Application logs remain in searchable storage for 30 days and archive storage for 180 days. User account export requests are fulfilled within 7 business days. Deleted accounts enter a 30-day recovery window before permanent removal unless a legal hold applies. Customer records are encrypted both in transit and at rest. Raw debugging traces must not contain secrets or payment information. The data governance owner maintains the retention register and deletion audit trail.

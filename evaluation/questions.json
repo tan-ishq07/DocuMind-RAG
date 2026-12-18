@@ -1,0 +1,261 @@
+[
+  {
+    "question": "What is the production database recovery time objective?",
+    "documents": [
+      "01-backup-policy.md"
+    ]
+  },
+  {
+    "question": "How often do full backups run?",
+    "documents": [
+      "01-backup-policy.md"
+    ]
+  },
+  {
+    "question": "How long does cold backup storage retain objects?",
+    "documents": [
+      "01-backup-policy.md"
+    ]
+  },
+  {
+    "question": "Which expenses require advance manager approval?",
+    "documents": [
+      "02-expenses-policy.md"
+    ]
+  },
+  {
+    "question": "What is the domestic travel meal reimbursement limit?",
+    "documents": [
+      "02-expenses-policy.md"
+    ]
+  },
+  {
+    "question": "When must receipts be submitted?",
+    "documents": [
+      "02-expenses-policy.md"
+    ]
+  },
+  {
+    "question": "When should a critical SEV-1 incident be escalated?",
+    "documents": [
+      "03-incident-response.md"
+    ]
+  },
+  {
+    "question": "How frequently are external status updates published during an incident?",
+    "documents": [
+      "03-incident-response.md"
+    ]
+  },
+  {
+    "question": "What is the deadline for a blameless incident review?",
+    "documents": [
+      "03-incident-response.md"
+    ]
+  },
+  {
+    "question": "Which accounts need multi-factor authentication?",
+    "documents": [
+      "04-access-control.md"
+    ]
+  },
+  {
+    "question": "How frequently are access reviews performed?",
+    "documents": [
+      "04-access-control.md"
+    ]
+  },
+  {
+    "question": "When are service account credentials rotated?",
+    "documents": [
+      "04-access-control.md"
+    ]
+  },
+  {
+    "question": "By when must a new employee complete security awareness training?",
+    "documents": [
+      "05-onboarding.md"
+    ]
+  },
+  {
+    "question": "What credentials do engineering interns receive?",
+    "documents": [
+      "05-onboarding.md"
+    ]
+  },
+  {
+    "question": "When is the first mentor feedback conversation scheduled?",
+    "documents": [
+      "05-onboarding.md"
+    ]
+  },
+  {
+    "question": "What proportion of production traffic is initially used for a canary rollout?",
+    "documents": [
+      "06-release-process.md"
+    ]
+  },
+  {
+    "question": "How long should a canary be observed?",
+    "documents": [
+      "06-release-process.md"
+    ]
+  },
+  {
+    "question": "What triggers a rollback to the previous stable version?",
+    "documents": [
+      "06-release-process.md"
+    ]
+  },
+  {
+    "question": "How long are application logs retained in searchable storage?",
+    "documents": [
+      "07-data-retention.md"
+    ]
+  },
+  {
+    "question": "What is the deadline for user account export requests?",
+    "documents": [
+      "07-data-retention.md"
+    ]
+  },
+  {
+    "question": "How long is the recovery window for a deleted account?",
+    "documents": [
+      "07-data-retention.md"
+    ]
+  },
+  {
+    "question": "What is the initial response deadline for priority-one support tickets?",
+    "documents": [
+      "08-support-sla.md"
+    ]
+  },
+  {
+    "question": "What hours does the support desk operate?",
+    "documents": [
+      "08-support-sla.md"
+    ]
+  },
+  {
+    "question": "What is the response target for standard support requests?",
+    "documents": [
+      "08-support-sla.md"
+    ]
+  },
+  {
+    "question": "For a production database incident, when do we escalate and what recovery target applies?",
+    "documents": [
+      "01-backup-policy.md",
+      "03-incident-response.md"
+    ]
+  },
+  {
+    "question": "What access restrictions and onboarding training apply to new interns?",
+    "documents": [
+      "04-access-control.md",
+      "05-onboarding.md"
+    ]
+  },
+  {
+    "question": "How quickly are critical incidents escalated and priority-one support tickets answered?",
+    "documents": [
+      "03-incident-response.md",
+      "08-support-sla.md"
+    ]
+  },
+  {
+    "question": "What are the archive retention rules for backups and application logs?",
+    "documents": [
+      "01-backup-policy.md",
+      "07-data-retention.md"
+    ]
+  },
+  {
+    "question": "What happens if a company laptop goes missing?",
+    "documents": [
+      "09-laptop-security.md"
+    ]
+  },
+  {
+    "question": "When must operating system security updates be installed?",
+    "documents": [
+      "09-laptop-security.md"
+    ]
+  },
+  {
+    "question": "How many supplier quotes are necessary for a purchase exceeding INR 100,000?",
+    "documents": [
+      "10-procurement.md"
+    ]
+  },
+  {
+    "question": "When are approved vendor invoices paid?",
+    "documents": [
+      "10-procurement.md"
+    ]
+  },
+  {
+    "question": "How frequently will employees receive simulated phishing messages?",
+    "documents": [
+      "11-security-awareness.md"
+    ]
+  },
+  {
+    "question": "What happens when somebody fails a phishing simulation?",
+    "documents": [
+      "11-security-awareness.md"
+    ]
+  },
+  {
+    "question": "What is the response time for urgent tickets about internal access?",
+    "documents": [
+      "12-internal-helpdesk.md"
+    ]
+  },
+  {
+    "question": "When can staff contact the internal IT helpdesk?",
+    "documents": [
+      "12-internal-helpdesk.md"
+    ]
+  },
+  {
+    "question": "How soon must a production database be restored after an outage?",
+    "documents": [
+      "01-backup-policy.md"
+    ]
+  },
+  {
+    "question": "What is the maximum food allowance when travelling within India?",
+    "documents": [
+      "02-expenses-policy.md"
+    ]
+  },
+  {
+    "question": "Who needs to approve a release before it reaches production?",
+    "documents": [
+      "06-release-process.md"
+    ]
+  },
+  {
+    "question": "How quickly is a customer's highest priority ticket acknowledged, versus an urgent internal access request?",
+    "documents": [
+      "08-support-sla.md",
+      "12-internal-helpdesk.md"
+    ]
+  },
+  {
+    "question": "How long do laptop and production database backups remain between scheduled backup runs?",
+    "documents": [
+      "01-backup-policy.md",
+      "09-laptop-security.md"
+    ]
+  },
+  {
+    "question": "When is annual security training due and when do new hires complete their first training?",
+    "documents": [
+      "05-onboarding.md",
+      "11-security-awareness.md"
+    ]
+  }
+]

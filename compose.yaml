@@ -1,0 +1,18 @@
+services:
+  documind:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      DOCUMIND_DB: /app/data/documind.sqlite
+      DOCUMIND_EMBEDDINGS: ${DOCUMIND_EMBEDDINGS:-tfidf}
+      DOCUMIND_ANSWERS: ${DOCUMIND_ANSWERS:-extractive}
+      OLLAMA_BASE_URL: ${DOCKER_OLLAMA_URL:-http://host.docker.internal:11434}
+      OLLAMA_EMBED_MODEL: ${OLLAMA_EMBED_MODEL:-nomic-embed-text}
+      OLLAMA_CHAT_MODEL: ${OLLAMA_CHAT_MODEL:-llama3.2}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - documind_data:/app/data
+volumes:
+  documind_data:

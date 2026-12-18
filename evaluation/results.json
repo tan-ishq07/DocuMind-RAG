@@ -1,0 +1,2008 @@
+{
+  "dataset": "Fictional Northstar Systems policy corpus",
+  "documents": 12,
+  "chunks": 16,
+  "k": 3,
+  "embedding_mode": "tfidf",
+  "note": "Synthetic retrieval-only benchmark; not real-world accuracy or neural LLM evaluation.",
+  "strategies": {
+    "keyword": {
+      "metrics": {
+        "queries": 42,
+        "recall_at_k": 0.9048,
+        "precision_at_k": 0.3413,
+        "hit_rate_at_k": 0.9524,
+        "mrr": 0.9405,
+        "median_retrieval_ms": 1.46,
+        "max_retrieval_ms": 3.55
+      },
+      "examples": [
+        {
+          "question": "What is the production database recovery time objective?",
+          "expected": [
+            "01-backup-policy.md"
+          ],
+          "retrieved": [
+            "01-backup-policy.md",
+            "09-laptop-security.md",
+            "03-incident-response.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 3.303832000028706
+        },
+        {
+          "question": "How often do full backups run?",
+          "expected": [
+            "01-backup-policy.md"
+          ],
+          "retrieved": [
+            "01-backup-policy.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.2645960000554624
+        },
+        {
+          "question": "How long does cold backup storage retain objects?",
+          "expected": [
+            "01-backup-policy.md"
+          ],
+          "retrieved": [
+            "01-backup-policy.md",
+            "07-data-retention.md",
+            "09-laptop-security.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.4535339998928976
+        },
+        {
+          "question": "Which expenses require advance manager approval?",
+          "expected": [
+            "02-expenses-policy.md"
+          ],
+          "retrieved": [
+            "02-expenses-policy.md",
+            "06-release-process.md",
+            "10-procurement.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 3.187594000110039
+        },
+        {
+          "question": "What is the domestic travel meal reimbursement limit?",
+          "expected": [
+            "02-expenses-policy.md"
+          ],
+          "retrieved": [
+            "02-expenses-policy.md",
+            "10-procurement.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.2812059999305347
+        },
+        {
+          "question": "When must receipts be submitted?",
+          "expected": [
+            "02-expenses-policy.md"
+          ],
+          "retrieved": [
+            "02-expenses-policy.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 0.9921979999489849
+        },
+        {
+          "question": "When should a critical SEV-1 incident be escalated?",
+          "expected": [
+            "03-incident-response.md"
+          ],
+          "retrieved": [
+            "03-incident-response.md",
+            "09-laptop-security.md",
+            "08-support-sla.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.0783120001178759
+        },
+        {
+          "question": "How frequently are external status updates published during an incident?",
+          "expected": [
+            "03-incident-response.md"
+          ],
+          "retrieved": [
+            "03-incident-response.md",
+            "09-laptop-security.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 2.1144590000403696
+        },
+        {
+          "question": "What is the deadline for a blameless incident review?",
+          "expected": [
+            "03-incident-response.md"
+          ],
+          "retrieved": [
+            "03-incident-response.md",
+            "09-laptop-security.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.0749099999429745
+        },
+        {
+          "question": "Which accounts need multi-factor authentication?",
+          "expected": [
+            "04-access-control.md"
+          ],
+          "retrieved": [
+            "04-access-control.md",
+            "07-data-retention.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.1607380001805723
+        },
+        {
+          "question": "How frequently are access reviews performed?",
+          "expected": [
+            "04-access-control.md"
+          ],
+          "retrieved": [
+            "04-access-control.md",
+            "01-backup-policy.md",
+            "10-procurement.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.908080000021073
+        },
+        {
+          "question": "When are service account credentials rotated?",
+          "expected": [
+            "04-access-control.md"
+          ],
+          "retrieved": [
+            "04-access-control.md",
+            "09-laptop-security.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.278225000078237
+        },
+        {
+          "question": "By when must a new employee complete security awareness training?",
+          "expected": [
+            "05-onboarding.md"
+          ],
+          "retrieved": [
+            "05-onboarding.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 2.635151000049518
+        },
+        {
+          "question": "What credentials do engineering interns receive?",
+          "expected": [
+            "05-onboarding.md"
+          ],
+          "retrieved": [
+            "05-onboarding.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.0686840000744269
+        },
+        {
+          "question": "When is the first mentor feedback conversation scheduled?",
+          "expected": [
+            "05-onboarding.md"
+          ],
+          "retrieved": [
+            "05-onboarding.md",
+            "06-release-process.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 2.3036010002215335
+        },
+        {
+          "question": "What proportion of production traffic is initially used for a canary rollout?",
+          "expected": [
+            "06-release-process.md"
+          ],
+          "retrieved": [
+            "06-release-process.md",
+            "01-backup-policy.md",
+            "03-incident-response.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.4562259998456284
+        },
+        {
+          "question": "How long should a canary be observed?",
+          "expected": [
+            "06-release-process.md"
+          ],
+          "retrieved": [
+            "06-release-process.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 2.1106850001615385
+        },
+        {
+          "question": "What triggers a rollback to the previous stable version?",
+          "expected": [
+            "06-release-process.md"
+          ],
+          "retrieved": [
+            "06-release-process.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 2.032127999882505
+        },
+        {
+          "question": "How long are application logs retained in searchable storage?",
+          "expected": [
+            "07-data-retention.md"
+          ],
+          "retrieved": [
+            "07-data-retention.md",
+            "01-backup-policy.md",
+            "12-internal-helpdesk.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.0482579998551955
+        },
+        {
+          "question": "What is the deadline for user account export requests?",
+          "expected": [
+            "07-data-retention.md"
+          ],
+          "retrieved": [
+            "07-data-retention.md",
+            "12-internal-helpdesk.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 2.881473000115875
+        },
+        {
+          "question": "How long is the recovery window for a deleted account?",
+          "expected": [
+            "07-data-retention.md"
+          ],
+          "retrieved": [
+            "07-data-retention.md",
+            "09-laptop-security.md",
+            "01-backup-policy.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.1947390000841551
+        },
+        {
+          "question": "What is the initial response deadline for priority-one support tickets?",
+          "expected": [
+            "08-support-sla.md"
+          ],
+          "retrieved": [
+            "08-support-sla.md",
+            "12-internal-helpdesk.md",
+            "03-incident-response.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.0703190000640461
+        },
+        {
+          "question": "What hours does the support desk operate?",
+          "expected": [
+            "08-support-sla.md"
+          ],
+          "retrieved": [
+            "08-support-sla.md",
+            "12-internal-helpdesk.md",
+            "09-laptop-security.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 2.314120000164621
+        },
+        {
+          "question": "What is the response target for standard support requests?",
+          "expected": [
+            "08-support-sla.md"
+          ],
+          "retrieved": [
+            "08-support-sla.md",
+            "12-internal-helpdesk.md",
+            "03-incident-response.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.4631429999099055
+        },
+        {
+          "question": "For a production database incident, when do we escalate and what recovery target applies?",
+          "expected": [
+            "01-backup-policy.md",
+            "03-incident-response.md"
+          ],
+          "retrieved": [
+            "03-incident-response.md",
+            "09-laptop-security.md",
+            "07-data-retention.md"
+          ],
+          "recall": 0.5,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.656264999837731
+        },
+        {
+          "question": "What access restrictions and onboarding training apply to new interns?",
+          "expected": [
+            "04-access-control.md",
+            "05-onboarding.md"
+          ],
+          "retrieved": [
+            "05-onboarding.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 0.5,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 2.1663089999037766
+        },
+        {
+          "question": "How quickly are critical incidents escalated and priority-one support tickets answered?",
+          "expected": [
+            "03-incident-response.md",
+            "08-support-sla.md"
+          ],
+          "retrieved": [
+            "08-support-sla.md",
+            "12-internal-helpdesk.md",
+            "09-laptop-security.md"
+          ],
+          "recall": 0.5,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 2.1362119998684648
+        },
+        {
+          "question": "What are the archive retention rules for backups and application logs?",
+          "expected": [
+            "01-backup-policy.md",
+            "07-data-retention.md"
+          ],
+          "retrieved": [
+            "07-data-retention.md",
+            "01-backup-policy.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.6666666666666666,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.259221000054822
+        },
+        {
+          "question": "What happens if a company laptop goes missing?",
+          "expected": [
+            "09-laptop-security.md"
+          ],
+          "retrieved": [
+            "09-laptop-security.md",
+            "12-internal-helpdesk.md",
+            "05-onboarding.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.9057380000049307
+        },
+        {
+          "question": "When must operating system security updates be installed?",
+          "expected": [
+            "09-laptop-security.md"
+          ],
+          "retrieved": [
+            "03-incident-response.md",
+            "09-laptop-security.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 0.5,
+          "ms": 1.1280649998752779
+        },
+        {
+          "question": "How many supplier quotes are necessary for a purchase exceeding INR 100,000?",
+          "expected": [
+            "10-procurement.md"
+          ],
+          "retrieved": [
+            "10-procurement.md",
+            "02-expenses-policy.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 2.339669999855687
+        },
+        {
+          "question": "When are approved vendor invoices paid?",
+          "expected": [
+            "10-procurement.md"
+          ],
+          "retrieved": [
+            "10-procurement.md",
+            "04-access-control.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.258425000060015
+        },
+        {
+          "question": "How frequently will employees receive simulated phishing messages?",
+          "expected": [
+            "11-security-awareness.md"
+          ],
+          "retrieved": [
+            "11-security-awareness.md",
+            "09-laptop-security.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.260537000007389
+        },
+        {
+          "question": "What happens when somebody fails a phishing simulation?",
+          "expected": [
+            "11-security-awareness.md"
+          ],
+          "retrieved": [
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.950630999999703
+        },
+        {
+          "question": "What is the response time for urgent tickets about internal access?",
+          "expected": [
+            "12-internal-helpdesk.md"
+          ],
+          "retrieved": [
+            "12-internal-helpdesk.md",
+            "08-support-sla.md",
+            "04-access-control.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.072224999916216
+        },
+        {
+          "question": "When can staff contact the internal IT helpdesk?",
+          "expected": [
+            "12-internal-helpdesk.md"
+          ],
+          "retrieved": [
+            "12-internal-helpdesk.md",
+            "05-onboarding.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 2.819988000055673
+        },
+        {
+          "question": "How soon must a production database be restored after an outage?",
+          "expected": [
+            "01-backup-policy.md"
+          ],
+          "retrieved": [
+            "09-laptop-security.md",
+            "06-release-process.md",
+            "03-incident-response.md"
+          ],
+          "recall": 0.0,
+          "precision_at_k": 0.0,
+          "hit": 0.0,
+          "mrr": 0,
+          "ms": 1.107444000126634
+        },
+        {
+          "question": "What is the maximum food allowance when travelling within India?",
+          "expected": [
+            "02-expenses-policy.md"
+          ],
+          "retrieved": [],
+          "recall": 0.0,
+          "precision_at_k": 0.0,
+          "hit": 0.0,
+          "mrr": 0,
+          "ms": 1.3867929999378248
+        },
+        {
+          "question": "Who needs to approve a release before it reaches production?",
+          "expected": [
+            "06-release-process.md"
+          ],
+          "retrieved": [
+            "06-release-process.md",
+            "09-laptop-security.md",
+            "03-incident-response.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.667208000071696
+        },
+        {
+          "question": "How quickly is a customer's highest priority ticket acknowledged, versus an urgent internal access request?",
+          "expected": [
+            "08-support-sla.md",
+            "12-internal-helpdesk.md"
+          ],
+          "retrieved": [
+            "12-internal-helpdesk.md",
+            "04-access-control.md"
+          ],
+          "recall": 0.5,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.1312189999443945
+        },
+        {
+          "question": "How long do laptop and production database backups remain between scheduled backup runs?",
+          "expected": [
+            "01-backup-policy.md",
+            "09-laptop-security.md"
+          ],
+          "retrieved": [
+            "01-backup-policy.md",
+            "09-laptop-security.md",
+            "12-internal-helpdesk.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.6666666666666666,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 1.674344000093697
+        },
+        {
+          "question": "When is annual security training due and when do new hires complete their first training?",
+          "expected": [
+            "05-onboarding.md",
+            "11-security-awareness.md"
+          ],
+          "retrieved": [
+            "11-security-awareness.md",
+            "05-onboarding.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.6666666666666666,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 3.550081999946997
+        }
+      ]
+    },
+    "vector": {
+      "metrics": {
+        "queries": 42,
+        "recall_at_k": 0.9286,
+        "precision_at_k": 0.3571,
+        "hit_rate_at_k": 0.9524,
+        "mrr": 0.9405,
+        "median_retrieval_ms": 7.17,
+        "max_retrieval_ms": 15.05
+      },
+      "examples": [
+        {
+          "question": "What is the production database recovery time objective?",
+          "expected": [
+            "01-backup-policy.md"
+          ],
+          "retrieved": [
+            "01-backup-policy.md",
+            "09-laptop-security.md",
+            "03-incident-response.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 13.584514000058334
+        },
+        {
+          "question": "How often do full backups run?",
+          "expected": [
+            "01-backup-policy.md"
+          ],
+          "retrieved": [
+            "01-backup-policy.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.265923999966617
+        },
+        {
+          "question": "How long does cold backup storage retain objects?",
+          "expected": [
+            "01-backup-policy.md"
+          ],
+          "retrieved": [
+            "01-backup-policy.md",
+            "07-data-retention.md",
+            "09-laptop-security.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 8.88971499989566
+        },
+        {
+          "question": "Which expenses require advance manager approval?",
+          "expected": [
+            "02-expenses-policy.md"
+          ],
+          "retrieved": [
+            "02-expenses-policy.md",
+            "06-release-process.md",
+            "10-procurement.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.694143999970038
+        },
+        {
+          "question": "What is the domestic travel meal reimbursement limit?",
+          "expected": [
+            "02-expenses-policy.md"
+          ],
+          "retrieved": [
+            "02-expenses-policy.md",
+            "10-procurement.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.333608000000822
+        },
+        {
+          "question": "When must receipts be submitted?",
+          "expected": [
+            "02-expenses-policy.md"
+          ],
+          "retrieved": [
+            "02-expenses-policy.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.9141430001309345
+        },
+        {
+          "question": "When should a critical SEV-1 incident be escalated?",
+          "expected": [
+            "03-incident-response.md"
+          ],
+          "retrieved": [
+            "03-incident-response.md",
+            "09-laptop-security.md",
+            "08-support-sla.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.130737000125009
+        },
+        {
+          "question": "How frequently are external status updates published during an incident?",
+          "expected": [
+            "03-incident-response.md"
+          ],
+          "retrieved": [
+            "03-incident-response.md",
+            "09-laptop-security.md",
+            "12-internal-helpdesk.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.594977000077051
+        },
+        {
+          "question": "What is the deadline for a blameless incident review?",
+          "expected": [
+            "03-incident-response.md"
+          ],
+          "retrieved": [
+            "03-incident-response.md",
+            "09-laptop-security.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.728411000063716
+        },
+        {
+          "question": "Which accounts need multi-factor authentication?",
+          "expected": [
+            "04-access-control.md"
+          ],
+          "retrieved": [
+            "04-access-control.md",
+            "07-data-retention.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 8.099467000192817
+        },
+        {
+          "question": "How frequently are access reviews performed?",
+          "expected": [
+            "04-access-control.md"
+          ],
+          "retrieved": [
+            "04-access-control.md",
+            "01-backup-policy.md",
+            "10-procurement.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.535147999988112
+        },
+        {
+          "question": "When are service account credentials rotated?",
+          "expected": [
+            "04-access-control.md"
+          ],
+          "retrieved": [
+            "04-access-control.md",
+            "09-laptop-security.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.0098189999043825
+        },
+        {
+          "question": "By when must a new employee complete security awareness training?",
+          "expected": [
+            "05-onboarding.md"
+          ],
+          "retrieved": [
+            "05-onboarding.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.53115499994783
+        },
+        {
+          "question": "What credentials do engineering interns receive?",
+          "expected": [
+            "05-onboarding.md"
+          ],
+          "retrieved": [
+            "05-onboarding.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.010016000094765
+        },
+        {
+          "question": "When is the first mentor feedback conversation scheduled?",
+          "expected": [
+            "05-onboarding.md"
+          ],
+          "retrieved": [
+            "05-onboarding.md",
+            "11-security-awareness.md",
+            "06-release-process.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.955322000043452
+        },
+        {
+          "question": "What proportion of production traffic is initially used for a canary rollout?",
+          "expected": [
+            "06-release-process.md"
+          ],
+          "retrieved": [
+            "06-release-process.md",
+            "01-backup-policy.md",
+            "03-incident-response.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.498359999999593
+        },
+        {
+          "question": "How long should a canary be observed?",
+          "expected": [
+            "06-release-process.md"
+          ],
+          "retrieved": [
+            "06-release-process.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.04783800010955
+        },
+        {
+          "question": "What triggers a rollback to the previous stable version?",
+          "expected": [
+            "06-release-process.md"
+          ],
+          "retrieved": [
+            "06-release-process.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 15.053992999810362
+        },
+        {
+          "question": "How long are application logs retained in searchable storage?",
+          "expected": [
+            "07-data-retention.md"
+          ],
+          "retrieved": [
+            "07-data-retention.md",
+            "01-backup-policy.md",
+            "12-internal-helpdesk.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 11.837069000193878
+        },
+        {
+          "question": "What is the deadline for user account export requests?",
+          "expected": [
+            "07-data-retention.md"
+          ],
+          "retrieved": [
+            "07-data-retention.md",
+            "12-internal-helpdesk.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 9.653942000113602
+        },
+        {
+          "question": "How long is the recovery window for a deleted account?",
+          "expected": [
+            "07-data-retention.md"
+          ],
+          "retrieved": [
+            "07-data-retention.md",
+            "09-laptop-security.md",
+            "01-backup-policy.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.054609999840977
+        },
+        {
+          "question": "What is the initial response deadline for priority-one support tickets?",
+          "expected": [
+            "08-support-sla.md"
+          ],
+          "retrieved": [
+            "08-support-sla.md",
+            "12-internal-helpdesk.md",
+            "03-incident-response.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 8.33480000005693
+        },
+        {
+          "question": "What hours does the support desk operate?",
+          "expected": [
+            "08-support-sla.md"
+          ],
+          "retrieved": [
+            "08-support-sla.md",
+            "12-internal-helpdesk.md",
+            "09-laptop-security.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.597491000069567
+        },
+        {
+          "question": "What is the response target for standard support requests?",
+          "expected": [
+            "08-support-sla.md"
+          ],
+          "retrieved": [
+            "08-support-sla.md",
+            "12-internal-helpdesk.md",
+            "03-incident-response.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.00054399981309
+        },
+        {
+          "question": "For a production database incident, when do we escalate and what recovery target applies?",
+          "expected": [
+            "01-backup-policy.md",
+            "03-incident-response.md"
+          ],
+          "retrieved": [
+            "03-incident-response.md",
+            "09-laptop-security.md",
+            "01-backup-policy.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.6666666666666666,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.637137999883635
+        },
+        {
+          "question": "What access restrictions and onboarding training apply to new interns?",
+          "expected": [
+            "04-access-control.md",
+            "05-onboarding.md"
+          ],
+          "retrieved": [
+            "05-onboarding.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 0.5,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.468919000075402
+        },
+        {
+          "question": "How quickly are critical incidents escalated and priority-one support tickets answered?",
+          "expected": [
+            "03-incident-response.md",
+            "08-support-sla.md"
+          ],
+          "retrieved": [
+            "08-support-sla.md",
+            "12-internal-helpdesk.md",
+            "09-laptop-security.md"
+          ],
+          "recall": 0.5,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.739315999790051
+        },
+        {
+          "question": "What are the archive retention rules for backups and application logs?",
+          "expected": [
+            "01-backup-policy.md",
+            "07-data-retention.md"
+          ],
+          "retrieved": [
+            "07-data-retention.md",
+            "01-backup-policy.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.6666666666666666,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.81337900005019
+        },
+        {
+          "question": "What happens if a company laptop goes missing?",
+          "expected": [
+            "09-laptop-security.md"
+          ],
+          "retrieved": [
+            "09-laptop-security.md",
+            "12-internal-helpdesk.md",
+            "05-onboarding.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 9.293864000028407
+        },
+        {
+          "question": "When must operating system security updates be installed?",
+          "expected": [
+            "09-laptop-security.md"
+          ],
+          "retrieved": [
+            "03-incident-response.md",
+            "09-laptop-security.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 0.5,
+          "ms": 4.15978000000905
+        },
+        {
+          "question": "How many supplier quotes are necessary for a purchase exceeding INR 100,000?",
+          "expected": [
+            "10-procurement.md"
+          ],
+          "retrieved": [
+            "10-procurement.md",
+            "02-expenses-policy.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 4.784706000009464
+        },
+        {
+          "question": "When are approved vendor invoices paid?",
+          "expected": [
+            "10-procurement.md"
+          ],
+          "retrieved": [
+            "10-procurement.md",
+            "04-access-control.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.116943000028186
+        },
+        {
+          "question": "How frequently will employees receive simulated phishing messages?",
+          "expected": [
+            "11-security-awareness.md"
+          ],
+          "retrieved": [
+            "11-security-awareness.md",
+            "09-laptop-security.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.821295000008831
+        },
+        {
+          "question": "What happens when somebody fails a phishing simulation?",
+          "expected": [
+            "11-security-awareness.md"
+          ],
+          "retrieved": [
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.270782000205145
+        },
+        {
+          "question": "What is the response time for urgent tickets about internal access?",
+          "expected": [
+            "12-internal-helpdesk.md"
+          ],
+          "retrieved": [
+            "12-internal-helpdesk.md",
+            "08-support-sla.md",
+            "04-access-control.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.211308000047211
+        },
+        {
+          "question": "When can staff contact the internal IT helpdesk?",
+          "expected": [
+            "12-internal-helpdesk.md"
+          ],
+          "retrieved": [
+            "12-internal-helpdesk.md",
+            "05-onboarding.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.205853000006755
+        },
+        {
+          "question": "How soon must a production database be restored after an outage?",
+          "expected": [
+            "01-backup-policy.md"
+          ],
+          "retrieved": [
+            "09-laptop-security.md",
+            "03-incident-response.md",
+            "06-release-process.md"
+          ],
+          "recall": 0.0,
+          "precision_at_k": 0.0,
+          "hit": 0.0,
+          "mrr": 0,
+          "ms": 7.205253999927663
+        },
+        {
+          "question": "What is the maximum food allowance when travelling within India?",
+          "expected": [
+            "02-expenses-policy.md"
+          ],
+          "retrieved": [],
+          "recall": 0.0,
+          "precision_at_k": 0.0,
+          "hit": 0.0,
+          "mrr": 0,
+          "ms": 7.594896000000517
+        },
+        {
+          "question": "Who needs to approve a release before it reaches production?",
+          "expected": [
+            "06-release-process.md"
+          ],
+          "retrieved": [
+            "06-release-process.md",
+            "09-laptop-security.md",
+            "03-incident-response.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 8.658968999952776
+        },
+        {
+          "question": "How quickly is a customer's highest priority ticket acknowledged, versus an urgent internal access request?",
+          "expected": [
+            "08-support-sla.md",
+            "12-internal-helpdesk.md"
+          ],
+          "retrieved": [
+            "12-internal-helpdesk.md",
+            "08-support-sla.md",
+            "04-access-control.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.6666666666666666,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.572238000193465
+        },
+        {
+          "question": "How long do laptop and production database backups remain between scheduled backup runs?",
+          "expected": [
+            "01-backup-policy.md",
+            "09-laptop-security.md"
+          ],
+          "retrieved": [
+            "09-laptop-security.md",
+            "01-backup-policy.md",
+            "12-internal-helpdesk.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.6666666666666666,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.26019799981259
+        },
+        {
+          "question": "When is annual security training due and when do new hires complete their first training?",
+          "expected": [
+            "05-onboarding.md",
+            "11-security-awareness.md"
+          ],
+          "retrieved": [
+            "11-security-awareness.md",
+            "05-onboarding.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.6666666666666666,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.043327000043064
+        }
+      ]
+    },
+    "hybrid": {
+      "metrics": {
+        "queries": 42,
+        "recall_at_k": 0.9167,
+        "precision_at_k": 0.3492,
+        "hit_rate_at_k": 0.9524,
+        "mrr": 0.9405,
+        "median_retrieval_ms": 6.46,
+        "max_retrieval_ms": 9.3
+      },
+      "examples": [
+        {
+          "question": "What is the production database recovery time objective?",
+          "expected": [
+            "01-backup-policy.md"
+          ],
+          "retrieved": [
+            "01-backup-policy.md",
+            "09-laptop-security.md",
+            "03-incident-response.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 8.499240999981339
+        },
+        {
+          "question": "How often do full backups run?",
+          "expected": [
+            "01-backup-policy.md"
+          ],
+          "retrieved": [
+            "01-backup-policy.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.600337000032596
+        },
+        {
+          "question": "How long does cold backup storage retain objects?",
+          "expected": [
+            "01-backup-policy.md"
+          ],
+          "retrieved": [
+            "01-backup-policy.md",
+            "09-laptop-security.md",
+            "07-data-retention.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.457481000097687
+        },
+        {
+          "question": "Which expenses require advance manager approval?",
+          "expected": [
+            "02-expenses-policy.md"
+          ],
+          "retrieved": [
+            "02-expenses-policy.md",
+            "06-release-process.md",
+            "10-procurement.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.222392999916337
+        },
+        {
+          "question": "What is the domestic travel meal reimbursement limit?",
+          "expected": [
+            "02-expenses-policy.md"
+          ],
+          "retrieved": [
+            "02-expenses-policy.md",
+            "10-procurement.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.909881999945355
+        },
+        {
+          "question": "When must receipts be submitted?",
+          "expected": [
+            "02-expenses-policy.md"
+          ],
+          "retrieved": [
+            "02-expenses-policy.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.079133999970509
+        },
+        {
+          "question": "When should a critical SEV-1 incident be escalated?",
+          "expected": [
+            "03-incident-response.md"
+          ],
+          "retrieved": [
+            "03-incident-response.md",
+            "09-laptop-security.md",
+            "08-support-sla.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.985509000060119
+        },
+        {
+          "question": "How frequently are external status updates published during an incident?",
+          "expected": [
+            "03-incident-response.md"
+          ],
+          "retrieved": [
+            "03-incident-response.md",
+            "09-laptop-security.md",
+            "12-internal-helpdesk.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.965693999996802
+        },
+        {
+          "question": "What is the deadline for a blameless incident review?",
+          "expected": [
+            "03-incident-response.md"
+          ],
+          "retrieved": [
+            "03-incident-response.md",
+            "09-laptop-security.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 8.343187000036778
+        },
+        {
+          "question": "Which accounts need multi-factor authentication?",
+          "expected": [
+            "04-access-control.md"
+          ],
+          "retrieved": [
+            "04-access-control.md",
+            "07-data-retention.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 9.295523999981015
+        },
+        {
+          "question": "How frequently are access reviews performed?",
+          "expected": [
+            "04-access-control.md"
+          ],
+          "retrieved": [
+            "04-access-control.md",
+            "10-procurement.md",
+            "01-backup-policy.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.914889999985462
+        },
+        {
+          "question": "When are service account credentials rotated?",
+          "expected": [
+            "04-access-control.md"
+          ],
+          "retrieved": [
+            "04-access-control.md",
+            "09-laptop-security.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.578771000022243
+        },
+        {
+          "question": "By when must a new employee complete security awareness training?",
+          "expected": [
+            "05-onboarding.md"
+          ],
+          "retrieved": [
+            "05-onboarding.md",
+            "11-security-awareness.md",
+            "10-procurement.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.939106999903743
+        },
+        {
+          "question": "What credentials do engineering interns receive?",
+          "expected": [
+            "05-onboarding.md"
+          ],
+          "retrieved": [
+            "05-onboarding.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.746875999875556
+        },
+        {
+          "question": "When is the first mentor feedback conversation scheduled?",
+          "expected": [
+            "05-onboarding.md"
+          ],
+          "retrieved": [
+            "05-onboarding.md",
+            "11-security-awareness.md",
+            "06-release-process.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.61564599997655
+        },
+        {
+          "question": "What proportion of production traffic is initially used for a canary rollout?",
+          "expected": [
+            "06-release-process.md"
+          ],
+          "retrieved": [
+            "06-release-process.md",
+            "01-backup-policy.md",
+            "03-incident-response.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.280925999841202
+        },
+        {
+          "question": "How long should a canary be observed?",
+          "expected": [
+            "06-release-process.md"
+          ],
+          "retrieved": [
+            "06-release-process.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.337518999975146
+        },
+        {
+          "question": "What triggers a rollback to the previous stable version?",
+          "expected": [
+            "06-release-process.md"
+          ],
+          "retrieved": [
+            "06-release-process.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.337072000154876
+        },
+        {
+          "question": "How long are application logs retained in searchable storage?",
+          "expected": [
+            "07-data-retention.md"
+          ],
+          "retrieved": [
+            "07-data-retention.md",
+            "01-backup-policy.md",
+            "12-internal-helpdesk.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 4.6701900000698515
+        },
+        {
+          "question": "What is the deadline for user account export requests?",
+          "expected": [
+            "07-data-retention.md"
+          ],
+          "retrieved": [
+            "07-data-retention.md",
+            "12-internal-helpdesk.md",
+            "04-access-control.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.669068000088373
+        },
+        {
+          "question": "How long is the recovery window for a deleted account?",
+          "expected": [
+            "07-data-retention.md"
+          ],
+          "retrieved": [
+            "07-data-retention.md",
+            "09-laptop-security.md",
+            "01-backup-policy.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 4.318999999895823
+        },
+        {
+          "question": "What is the initial response deadline for priority-one support tickets?",
+          "expected": [
+            "08-support-sla.md"
+          ],
+          "retrieved": [
+            "08-support-sla.md",
+            "12-internal-helpdesk.md",
+            "03-incident-response.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.195156000079805
+        },
+        {
+          "question": "What hours does the support desk operate?",
+          "expected": [
+            "08-support-sla.md"
+          ],
+          "retrieved": [
+            "08-support-sla.md",
+            "12-internal-helpdesk.md",
+            "09-laptop-security.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.626159000006737
+        },
+        {
+          "question": "What is the response target for standard support requests?",
+          "expected": [
+            "08-support-sla.md"
+          ],
+          "retrieved": [
+            "08-support-sla.md",
+            "12-internal-helpdesk.md",
+            "03-incident-response.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.117654000036055
+        },
+        {
+          "question": "For a production database incident, when do we escalate and what recovery target applies?",
+          "expected": [
+            "01-backup-policy.md",
+            "03-incident-response.md"
+          ],
+          "retrieved": [
+            "03-incident-response.md",
+            "09-laptop-security.md",
+            "01-backup-policy.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.6666666666666666,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 8.001166999974885
+        },
+        {
+          "question": "What access restrictions and onboarding training apply to new interns?",
+          "expected": [
+            "04-access-control.md",
+            "05-onboarding.md"
+          ],
+          "retrieved": [
+            "05-onboarding.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 0.5,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.581659999937983
+        },
+        {
+          "question": "How quickly are critical incidents escalated and priority-one support tickets answered?",
+          "expected": [
+            "03-incident-response.md",
+            "08-support-sla.md"
+          ],
+          "retrieved": [
+            "08-support-sla.md",
+            "12-internal-helpdesk.md",
+            "09-laptop-security.md"
+          ],
+          "recall": 0.5,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.005318999972587
+        },
+        {
+          "question": "What are the archive retention rules for backups and application logs?",
+          "expected": [
+            "01-backup-policy.md",
+            "07-data-retention.md"
+          ],
+          "retrieved": [
+            "07-data-retention.md",
+            "01-backup-policy.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.6666666666666666,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.334565999850383
+        },
+        {
+          "question": "What happens if a company laptop goes missing?",
+          "expected": [
+            "09-laptop-security.md"
+          ],
+          "retrieved": [
+            "09-laptop-security.md",
+            "12-internal-helpdesk.md",
+            "05-onboarding.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 7.807725000020582
+        },
+        {
+          "question": "When must operating system security updates be installed?",
+          "expected": [
+            "09-laptop-security.md"
+          ],
+          "retrieved": [
+            "03-incident-response.md",
+            "09-laptop-security.md",
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 0.5,
+          "ms": 6.9455029999971885
+        },
+        {
+          "question": "How many supplier quotes are necessary for a purchase exceeding INR 100,000?",
+          "expected": [
+            "10-procurement.md"
+          ],
+          "retrieved": [
+            "10-procurement.md",
+            "02-expenses-policy.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.532921000167335
+        },
+        {
+          "question": "When are approved vendor invoices paid?",
+          "expected": [
+            "10-procurement.md"
+          ],
+          "retrieved": [
+            "10-procurement.md",
+            "04-access-control.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.453061999991405
+        },
+        {
+          "question": "How frequently will employees receive simulated phishing messages?",
+          "expected": [
+            "11-security-awareness.md"
+          ],
+          "retrieved": [
+            "11-security-awareness.md",
+            "09-laptop-security.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 4.294236999839995
+        },
+        {
+          "question": "What happens when somebody fails a phishing simulation?",
+          "expected": [
+            "11-security-awareness.md"
+          ],
+          "retrieved": [
+            "11-security-awareness.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 8.615174999931696
+        },
+        {
+          "question": "What is the response time for urgent tickets about internal access?",
+          "expected": [
+            "12-internal-helpdesk.md"
+          ],
+          "retrieved": [
+            "12-internal-helpdesk.md",
+            "08-support-sla.md",
+            "04-access-control.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.408616000067923
+        },
+        {
+          "question": "When can staff contact the internal IT helpdesk?",
+          "expected": [
+            "12-internal-helpdesk.md"
+          ],
+          "retrieved": [
+            "12-internal-helpdesk.md",
+            "05-onboarding.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.190989000060654
+        },
+        {
+          "question": "How soon must a production database be restored after an outage?",
+          "expected": [
+            "01-backup-policy.md"
+          ],
+          "retrieved": [
+            "09-laptop-security.md",
+            "03-incident-response.md",
+            "06-release-process.md"
+          ],
+          "recall": 0.0,
+          "precision_at_k": 0.0,
+          "hit": 0.0,
+          "mrr": 0,
+          "ms": 6.387470999925426
+        },
+        {
+          "question": "What is the maximum food allowance when travelling within India?",
+          "expected": [
+            "02-expenses-policy.md"
+          ],
+          "retrieved": [],
+          "recall": 0.0,
+          "precision_at_k": 0.0,
+          "hit": 0.0,
+          "mrr": 0,
+          "ms": 8.212944999968386
+        },
+        {
+          "question": "Who needs to approve a release before it reaches production?",
+          "expected": [
+            "06-release-process.md"
+          ],
+          "retrieved": [
+            "06-release-process.md",
+            "09-laptop-security.md",
+            "03-incident-response.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 6.58225000006496
+        },
+        {
+          "question": "How quickly is a customer's highest priority ticket acknowledged, versus an urgent internal access request?",
+          "expected": [
+            "08-support-sla.md",
+            "12-internal-helpdesk.md"
+          ],
+          "retrieved": [
+            "12-internal-helpdesk.md",
+            "04-access-control.md"
+          ],
+          "recall": 0.5,
+          "precision_at_k": 0.3333333333333333,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 9.285365999858186
+        },
+        {
+          "question": "How long do laptop and production database backups remain between scheduled backup runs?",
+          "expected": [
+            "01-backup-policy.md",
+            "09-laptop-security.md"
+          ],
+          "retrieved": [
+            "09-laptop-security.md",
+            "01-backup-policy.md",
+            "12-internal-helpdesk.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.6666666666666666,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.5358100000830746
+        },
+        {
+          "question": "When is annual security training due and when do new hires complete their first training?",
+          "expected": [
+            "05-onboarding.md",
+            "11-security-awareness.md"
+          ],
+          "retrieved": [
+            "11-security-awareness.md",
+            "05-onboarding.md"
+          ],
+          "recall": 1.0,
+          "precision_at_k": 0.6666666666666666,
+          "hit": 1.0,
+          "mrr": 1.0,
+          "ms": 5.125374000044758
+        }
+      ]
+    }
+  }
+}

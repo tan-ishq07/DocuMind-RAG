@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101c2d">
+  <title>DocuMind | Knowledge workspace</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="/" aria-label="DocuMind home"><span class="mark">D<span></span></span><span>DocuMind<small>Knowledge assistant</small></span></a>
+      <div class="sidebar-section">
+        <div class="section-head"><h2>Knowledge base</h2><span id="doc-count" class="count">0</span></div>
+        <label class="upload" id="drop-zone">
+          <input id="file-input" type="file" multiple accept=".pdf,.docx,.txt,.md,.csv" class="sr-only">
+          <span class="upload-icon">↑</span><strong>Upload documents</strong><small>PDF, DOCX, TXT, MD, CSV · 10 MB</small>
+        </label>
+        <button class="secondary dark" id="demo-button">Load sample documents</button>
+        <p id="upload-message" class="feedback" role="status"></p>
+        <div class="section-head list-heading"><h2>Documents</h2><button id="select-all" class="text-button">Select all</button></div>
+        <div id="documents" class="documents"><p class="empty-list">Your documents will appear here.</p></div>
+      </div>
+      <div class="sidebar-footer">
+        <span class="live-dot"></span><span>Local workspace</span><a href="/docs" target="_blank" rel="noopener">API docs ↗</a>
+      </div>
+    </aside>
+    <main>
+      <header class="topbar">
+        <div><p class="eyebrow">WORKSPACE / KNOWLEDGE</p><h1>Knowledge workspace</h1></div>
+        <div class="status-pills"><span id="model-pill" class="pill"><span class="live-dot"></span> Connecting</span><button id="clear-chat" class="clear-btn">New chat</button></div>
+      </header>
+      <section class="stats" aria-label="Workspace overview">
+        <div><span>Documents indexed</span><strong id="stat-docs">0</strong></div>
+        <div><span>Searchable chunks</span><strong id="stat-chunks">0</strong></div>
+        <div><span>Retrieval strategy</span><strong id="stat-mode">Hybrid</strong></div>
+        <div><span>Last retrieval</span><strong id="stat-latency">—</strong></div>
+      </section>
+      <div class="workbench">
+        <section class="chat-card" aria-label="Document chat">
+          <div class="panel-header"><div><h2>Ask your documents</h2><p>Answers grounded in your knowledge base.</p></div><span class="panel-icon">✦</span></div>
+          <div class="chat-feed" id="chat-feed" aria-live="polite">
+            <div class="welcome" id="welcome">
+              <div class="welcome-mark">✦</div>
+              <h2>What would you like to know?</h2>
+              <p>Upload a document or explore the sample knowledge base. Every answer includes the evidence used to retrieve it.</p>
+              <div class="suggestions" id="suggestions">
+                <button data-question="What is the backup recovery time objective?">Backup recovery target <span>↗</span></button>
+                <button data-question="Which expenses need manager approval?">Expense approval rules <span>↗</span></button>
+                <button data-question="When should a critical incident be escalated?">Incident escalation <span>↗</span></button>
+                <button data-question="How often are access reviews performed?">Access review schedule <span>↗</span></button>
+              </div>
+            </div>
+          </div>
+          <form class="composer" id="query-form">
+            <label for="question" class="sr-only">Ask a question</label>
+            <textarea id="question" placeholder="Ask a question about your documents…" maxlength="1000" rows="2" required></textarea>
+            <div class="composer-bottom">
+              <div class="controls">
+                <label>Retrieval <select id="mode"><option value="hybrid">Hybrid</option><option value="vector">Vector</option><option value="keyword">Keyword</option></select></label>
+                <label>Sources <select id="top-k"><option value="3">3</option><option value="4" selected>4</option><option value="6">6</option><option value="8">8</option></select></label>
+              </div>
+              <button class="send" id="send" type="submit">Ask <span>↗</span></button>
+            </div>
+          </form>
+          <p id="mode-note" class="footnote">Loading provider settings…</p>
+        </section>
+        <aside class="evidence-card" aria-label="Retrieved evidence">
+          <div class="panel-header"><div><h2>Source evidence</h2><p id="source-summary">Retrieved passages appear here.</p></div><span class="source-icon">≡</span></div>
+          <div id="source-list" class="source-list">
+            <div class="source-empty"><div>▤</div><strong>No sources yet</strong><p>Ask a question to inspect supporting passages.</p></div>
+          </div>
+          <div class="evidence-footer"><span class="live-dot"></span> Source scores show relative relevance, not probability of correctness.</div>
+        </aside>
+      </div>
+    </main>
+  </div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

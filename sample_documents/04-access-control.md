@@ -1,0 +1,2 @@
+# Northstar Systems — Access Control
+All privileged accounts require multi-factor authentication (MFA). Access reviews are performed every 90 days. Departing employees lose system access on their final working day; urgent terminations require immediate revocation. Service account credentials rotate every 60 days. Role-based access controls implement the principle of least privilege. New production access requests require an approved ticket and owner authorization. The security team owns the access review schedule and audits privileged accounts.

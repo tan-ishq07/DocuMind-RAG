@@ -1,0 +1,2 @@
+# Northstar Systems — Employee Onboarding
+New employees complete security awareness training within their first 7 calendar days. The onboarding checklist includes laptop enrollment, identity verification, development environment setup and a meeting with the assigned mentor. Engineering interns receive a sandbox environment rather than production credentials. New joiners schedule a first feedback conversation with their mentor after 30 days. Human Resources coordinates document collection and orientation. Access to internal systems follows the access control policy.
